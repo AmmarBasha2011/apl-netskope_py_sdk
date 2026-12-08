@@ -1,0 +1,20 @@
+{
+  "name": "netskope_py_sdk",
+  "package": "netskope-py-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة netskope_py_sdk — مكتبة netskope للغة APL للغة APL",
+  "description": "مكتبة netskope للغة APL. كلمات عربية للغة APL تلف حزمة netskope.",
+  "entry": "netskope_py_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "netskope-py-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "netskope_py_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-netskope_py_sdk"
+}
